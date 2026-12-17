@@ -4,7 +4,8 @@ CAD, manufacturing files and brake calculations for the **Innovators GUC** urban
 
 The repository focuses on the vehicle dynamics systems: **braking, front suspension, steering and wheel fixation**. A team of 36 designed these systems in under three months, keeping the complete dynamics package **under 20 kg** and validating it against the competition regulations from first principles.
 
-> **My role:** Khalid Shehabeldin – Brakes Subteam Head (Mar 2025 – Feb 2026), then Dynamics Team Vice President (Feb 2026 – present), leading the suspension, braking and steering design.
+> **My role:** Khalid Shehabeldin – Brakes Subteam Head (Mar 2025 – Feb 2026), then Dynamics Team Vice President (Feb 2026 – present).
+> **I designed the complete brake system:** the pedal box and master cylinder, the calipers, rotors and their mounts, the handbrake and the brake-line routing. I also wrote the MATLAB brake sizing in `analysis/`. Front suspension and steering were designed by the dynamics team under my lead.
 
 ---
 
@@ -88,4 +89,4 @@ These are the inputs used in the brake calculation script.
 
 ---
 
-Team project by **Innovators GUC**, German University in Cairo. Dynamics systems led by [Khalid Shehabeldin](https://www.linkedin.com/in/khalidshehabeldin).
+Team project by **Innovators GUC**, German University in Cairo. Brake system designed by [Khalid Shehabeldin](https://www.linkedin.com/in/khalidshehabeldin), who also led the dynamics systems.
