@@ -1,0 +1,26 @@
+# SolidWorks lock and temp files
+~$*
+*.bak
+*.swp
+# SolidWorks Simulation results and topology databases (regenerate from the models)
+*.CWR
+*.cwr
+*.gsz
+*.DF1
+*.DF2
+*.BD2
+*.BDF
+*.SL4
+*.MFC
+*.par
+*.vtm
+*.idx
+*.onf
+*-GD/
+*-GD_*/
+*-GGD/
+PerformanceLog.txt
+authorization.log
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,2 +1,16 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# CAD and binary files
+*.SLDPRT binary
+*.sldprt binary
+*.SLDASM binary
+*.sldasm binary
+*.SLDDRW binary
+*.STEP binary
+*.step binary
+*.STL binary
+*.DXF binary
+*.pdf binary
+*.PDF binary
+*.mlx binary
+*.jpg binary
